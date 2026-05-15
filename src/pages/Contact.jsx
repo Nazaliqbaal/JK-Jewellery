@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import ContactForm from "../components/contact/ContactForm";
+import useSEO from "../hooks/useSEO";
 
 const CONTACT_INFO = [
   {
@@ -28,6 +29,13 @@ const CONTACT_INFO = [
 ];
 
 export default function Contact() {
+  useSEO({
+    title: "Contact JK Jewellery — Book an Appointment in Dubai",
+    description:
+      "Get in touch with JK Jewellery. Visit us at 1005, The Burlington Tower, Business Bay, Dubai. Call +971 52 681 7434 or email info@jkdxb.com. Appointments only, Monday to Friday.",
+    path: "/contact",
+  });
+
   return (
     <div>
       {/* Header */}

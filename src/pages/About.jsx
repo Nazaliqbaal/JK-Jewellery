@@ -1,6 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { useOutletContext } from "react-router-dom";
+import useSEO from "../hooks/useSEO";
 
 const MINING_IMG =
   "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/c27731cbf_generated_image.png";
@@ -25,6 +26,13 @@ function AnimatedBlock({ children, delay = 0 }) {
 }
 
 export default function About() {
+  useSEO({
+    title: "About JK Jewellery — Our Story, Mining & Global Sourcing",
+    description:
+      "Learn about JK Jewellery's global heritage — direct mining partnerships across Africa, trading operations in Dubai's Business Bay, and a philosophy built on trust, provenance, and master craftsmanship.",
+    path: "/about",
+  });
+
   const { openAppointment } = useOutletContext();
 
   return (

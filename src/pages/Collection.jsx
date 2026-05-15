@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import CategorySection from "../components/collection/CategorySection";
+import useSEO from "../hooks/useSEO";
 
 const CATEGORIES = [
   {
@@ -97,6 +98,13 @@ const CATEGORIES = [
 ];
 
 export default function Collection() {
+  useSEO({
+    title: "Collection — Precious Stones, Gold Bullion & Bespoke Jewellery",
+    description:
+      "Explore JK Jewellery's curated collection: rough diamonds, gold bullion & doré bars, rare gemstones, bespoke luxury jewellery, and artistic creations — sourced directly from Africa and global trading hubs.",
+    path: "/collection",
+  });
+
   return (
     <div>
       {/* Page Header */}
