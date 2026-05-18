@@ -1,10 +1,7 @@
 import { Link } from "react-router-dom";
 import logo from "../assets/logo-trans.png";
 
-
-const LOGO_URL =
-  "https://media.base44.com/images/public/user_69f08d9c37d56b455c5abe3d/1a1d1b900_jktransparent.png";
-
+const LOGO_URL = logo;
 export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
