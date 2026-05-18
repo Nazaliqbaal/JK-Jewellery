@@ -2,13 +2,14 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { useOutletContext } from "react-router-dom";
 import useSEO from "../hooks/useSEO";
+import emerald from "../assets/emerald.png";
+import mining from "../assets/mining.png";
+import dubai from "../assets/dubai.png";
 
-const MINING_IMG =
-  "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/c27731cbf_generated_image.png";
-const DUBAI_IMG =
-  "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/017e1a57b_generated_f7b24c7c.png";
-const DIAMOND_IMG =
-  "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/91f47a35d_generated_image.png";
+
+const MINING_IMG =mining
+const DUBAI_IMG =dubai 
+const DIAMOND_IMG = emerald;
 
 function AnimatedBlock({ children, delay = 0 }) {
   const ref = useRef(null);

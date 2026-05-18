@@ -16,8 +16,6 @@ export default function EditableImage({
     const file = e.target.files[0];
     if (!file) return;
     setUploading(true);
-    // const { file_url } = await base44.integrations.Core.UploadFile({ file });
-    // setImgSrc(file_url);
     if (onReplace) onReplace(file_url);
     setUploading(false);
   };

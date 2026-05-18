@@ -2,28 +2,29 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
+import stones from "../../assets/stones.png";
+import necklace from "../../assets/necklace-making.png";
+import emerald from "../../assets/emerald.png";
+
 
 const OFFERINGS = [
   {
     title: "Precious Stones",
     description:
       "Rare gemstones sourced from the world's most exclusive deposits. Diamonds, emeralds, rubies, and sapphires of exceptional provenance.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/91f47a35d_generated_image.png",
+    image:emerald
   },
   {
     title: "Bullion & Gold Trading",
     description:
       "Investment-grade gold bullion, doré bars, and ornamental gold — traded with full transparency and certified authenticity.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/f71b08859_generated_977f5015.png",
+    image: stones,
   },
   {
     title: "Custom Creations",
     description:
       "Bespoke jewellery and luxury artifacts, hand-crafted by master artisans to transform precious materials into enduring works of art.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/ea41934dc_generated_image.png",
+    image: necklace,
   },
 ];
 

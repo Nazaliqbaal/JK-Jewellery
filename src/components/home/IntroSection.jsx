@@ -1,9 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-
-const DIAMOND_IMG =
-  "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/ba52b822e_generated_image.png";
+import roughDiamond from "../../assets/roughDiamond.png";
 
 export default function IntroSection() {
   const ref = useRef(null);
@@ -51,7 +49,7 @@ export default function IntroSection() {
           >
             <div className="aspect-square relative overflow-hidden border border-gold-muted">
               <img
-                src="https://media.base44.com/images/public/69f08dc4cd34f2419a186808/b4a3134fd_generated_f04e65b9.png"
+                src={roughDiamond}
                 alt="Raw diamond"
                 className="w-full h-full object-cover"
               />

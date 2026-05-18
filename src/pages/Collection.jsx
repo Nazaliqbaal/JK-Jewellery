@@ -1,6 +1,12 @@
 import { motion } from "framer-motion";
 import CategorySection from "../components/collection/CategorySection";
 import useSEO from "../hooks/useSEO";
+// @ts-ignore
+import africaMining from "../assets/africa-mining.png";
+import silverWare from "../assets/silverware.png";
+import horse from "../assets/horse.png";
+import precious from "../assets/precious.png";
+
 
 const CATEGORIES = [
   {
@@ -8,8 +14,7 @@ const CATEGORIES = [
     title: "Precious Materials Trading",
     description:
       "We deal in the finest precious stones and metals, sourced directly from mines and global trading hubs. Each piece is verified for authenticity and graded to the highest international standards.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/ba52b822e_generated_image.png",
+    image: precious,
     items: [
       {
         name: "Bullion & Doré Bars",
@@ -34,8 +39,7 @@ const CATEGORIES = [
     title: "Custom Luxury Creations",
     description:
       "Our master artisans transform the world's rarest materials into bespoke works of art. Every creation is a unique expression of luxury, crafted to the exact specifications of our clientele.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/4ebfd1d27_generated_bfef2293.png",
+    image: silverWare,
     items: [
       {
         name: "Customized Jewellery",
@@ -56,8 +60,7 @@ const CATEGORIES = [
     title: "Artistic and Religious Replicas",
     description:
       "Exquisite replicas of cultural and religious significance, meticulously crafted using precious stones and metals. Each piece honors tradition while showcasing exceptional artistry.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/d28662ad9_generated_image.png",
+    image: horse,
     items: [
       {
         name: "Precious Stone Statue Replicas",
@@ -78,8 +81,7 @@ const CATEGORIES = [
     title: "Sourcing and Mining",
     description:
       "Our direct presence in Africa's most prolific mining regions ensures unmatched access to raw precious materials. We operate with full ethical compliance and traceable supply chains.",
-    image:
-      "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/b8660a07e_generated_cdf12d8c.png",
+    image: africaMining,
     items: [
       {
         name: "Mining Operations in Africa",

@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { useOutletContext } from "react-router-dom";
+import heroBg from "../../assets/hero-bg.png";
+import logoTrans from "../../assets/logo-trans.png";
 
-const LOGO_URL =
-  "https://media.base44.com/images/public/user_69f08d9c37d56b455c5abe3d/1a1d1b900_jktransparent.png";
-const HERO_BG =
-  "https://media.base44.com/images/public/69f08dc4cd34f2419a186808/e2c17c041_generated_98cdd32c.png";
+const LOGO_URL = logoTrans;
+const HERO_BG = heroBg;
 const WHATSAPP_NUMBER = "971526817434";
 const WHATSAPP_MESSAGE = encodeURIComponent(
   "Hello, I would like to inquire about your services",
