@@ -2,9 +2,9 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import stones from "../../assets/stones.png";
+import stones from "../../assets/stones.avif";
 import necklace from "../../assets/necklace-making.png";
-import emerald from "../../assets/emerald.png";
+import bullion from "../../assets/bullion.png";
 
 
 const OFFERINGS = [
@@ -12,13 +12,13 @@ const OFFERINGS = [
     title: "Precious Stones",
     description:
       "Rare gemstones sourced from the world's most exclusive deposits. Diamonds, emeralds, rubies, and sapphires of exceptional provenance.",
-    image:emerald
+    image:stones
   },
   {
     title: "Bullion & Gold Trading",
     description:
       "Investment-grade gold bullion, doré bars, and ornamental gold — traded with full transparency and certified authenticity.",
-    image: stones,
+    image: bullion,
   },
   {
     title: "Custom Creations",
